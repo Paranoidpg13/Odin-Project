@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+   
+}
+.inputsection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    flex-basis: 100%;
+}
+
+.btnsection {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+
+
+
+.rowscols {
+    width: 30px;
+    
+}
+.blk, .random, .eraser {
+    width: 100px;
+    height: 50px;
+    background-color: white;
+    border: 1px solid black;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.blk {
+    background-color: black;
+    color: white;
+}
+
+.random {
+    background: radial-gradient(circle, red, yellow, green, blue, indigo, violet);
+    color: black;
+}
+.eraser {
+    background-color: white;
+    color: black;
+}
+#sketch_area {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 100px auto;
+    background-color: white;
+}
+
+.grid-cell {
+    border: 1px solid whitesmoke;
+}
