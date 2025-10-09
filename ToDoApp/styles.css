@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-wrap: nowrap;
+    position: relative;
+    align-items: flex-start;
+}
+.task-stats {
+    /* border: 2px dashed green; */
+    flex-basis: 50%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.shape {
+    width: fit-content;
+    height: fit-content;
+    border-radius: 10%;
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px dashed red;
+    margin-left: 10px;
+    padding: 10px;
+    flex-direction: column;
+    overflow-wrap: normal;
+}
+
+.task-manager {
+    height: fit-content;
+    flex-basis: 20%;
+    border: 2px dashed blue;
+    border-radius: 10%;
+    padding: 10px;
+    background-color: lightyellow;
+}
+
+.task-list {
+    display: none;
+}
+
+.task-style {
+    width: 250px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    background-color: lightgray;
+    flex-wrap: wrap;
+
+}
+
+.addable-style {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.partition {
+    display: none;
+    font-weight: 100;
+
+}
+
+.shape1 {
+    background-color: lightblue;
+}
+.shape2 {
+    background-color: lightgreen;
+}
+.shape3 {
+    background-color: lightcoral;
+}
